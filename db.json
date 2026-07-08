@@ -1,0 +1,87 @@
+{
+  "inventory_items": {
+    "kn03doc09me": {
+      "outletId": "s83vdell3or",
+      "name": "Onions",
+      "quantity": 45,
+      "unit": "kg",
+      "threshold": 10
+    },
+    "n5mi1zp224": {
+      "outletId": "s83vdell3or",
+      "name": "Onions",
+      "quantity": 45,
+      "unit": "kg",
+      "threshold": 10
+    },
+    "ousogdo6lec": {
+      "outletId": "s83vdell3or",
+      "name": "Chicken Breast",
+      "quantity": 8,
+      "unit": "kg",
+      "threshold": 15
+    },
+    "mjvnaco88v": {
+      "outletId": "s83vdell3or",
+      "name": "Chicken Breast",
+      "quantity": 8,
+      "unit": "kg",
+      "threshold": 15
+    },
+    "by84q5n88q": {
+      "outletId": "s83vdell3or",
+      "name": "Basmati Rice",
+      "quantity": 120,
+      "unit": "kg",
+      "threshold": 50
+    },
+    "tz2vcildbdc": {
+      "outletId": "s83vdell3or",
+      "name": "Basmati Rice",
+      "quantity": 120,
+      "unit": "kg",
+      "threshold": 50
+    }
+  },
+  "users": {
+    "mock-demo-owner-uid": {
+      "email": "demo.owner@cravecraft.app",
+      "role": "owner",
+      "isPaid": true,
+      "hasCompletedOnboarding": true,
+      "createdAt": 1783350433002
+    },
+    "mock-google-user-uid": {
+      "email": "google.user@example.com",
+      "role": "owner",
+      "isPaid": true,
+      "hasCompletedOnboarding": false,
+      "createdAt": 1783350564721
+    }
+  },
+  "restaurants": {
+    "zb0crm76c1h": {
+      "name": "spice garder",
+      "ownerId": "mock-demo-owner-uid",
+      "createdAt": 1783350453752
+    }
+  },
+  "outlets": {
+    "sempdx2b9i": {
+      "restaurantId": "zb0crm76c1h",
+      "name": "downtown branch",
+      "location": "mumbai",
+      "createdAt": 1783350454062
+    }
+  },
+  "audit_logs": {
+    "v8e5qsqh8w": {
+      "type": "login_failed",
+      "email": "unknown-pin",
+      "role": "unknown",
+      "outletId": "",
+      "message": "Failed PIN login attempt: Invalid PIN code entered.",
+      "createdAt": 1783350560700
+    }
+  }
+}
